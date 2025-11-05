@@ -27,6 +27,15 @@ Devido uma serie de novos processos e realocação, atuei na área de desenvolvi
 ## Experiência
 Experiência de trabalho mais recente:
 
+[<img align="left" height="94px" width="94px" alt="Gran" src="./assets/images/logo-gran.png" style="border-radius:10px;"/>](https://polgo.com.br)
+
+**Software Engineer Assistant** \
+[**Gran**](https://polgo.com.br) • Integral (Remoto) • (11/2025 - atualmente 5)\
+Linguagens e Tecnologias: `NodeJS`, `TypeScript`, `VueJS`, `Docker`\
+Projetos em destaque: 
+<br/>
+<br/>
+
 [<img align="left" height="94px" width="94px" alt="Grupo Polgo" src="./assets/images/logo-grupo-polgo.png" style="border-radius:10px;"/>](https://polgo.com.br)
 
 **Desenvolvedora Full Stack** \
